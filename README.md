@@ -10,13 +10,10 @@
 
 ## Screenshots
 
-<!--
-Upload your screenshots to a `screenshots/` folder in this repository and uncomment the table below:
-
 | Connection Hub | Live Cinema HUD | Post-Workout Analytics | Personal Records & Heatmap |
 | :---: | :---: | :---: | :---: |
 | <img src="screenshots/01_hub.png" width="210"/> | <img src="screenshots/02_hud.png" width="210"/> | <img src="screenshots/03_analytics.png" width="210"/> | <img src="screenshots/04_progress.png" width="210"/> |
--->
+
 
 > **Try without equipment:** Launch the built-in **Demo Mode** from the home screen to simulate all 4 cardio machines and explore the live HUD and analytics right away.
 
