@@ -1,5 +1,7 @@
 # Aurespo — Offline BLE Cardio Computer & Analytics
 
+**Язык / Language:** [Русский (README.ru.md)](README.ru.md) | **English**
+
 **Turn your rowing machine, indoor bike, treadmill, or stepper into a smart training station via Bluetooth Low Energy (BLE) — 100% offline, no accounts, no cloud tracking.**
 
 ---
