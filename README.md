@@ -2,9 +2,6 @@
 
 **Turn your rowing machine, indoor bike, treadmill, or stepper into a smart training station via Bluetooth Low Energy (BLE) — 100% offline, no accounts, no cloud tracking.**
 
-[![Download APK](https://shields.io)]([https://github.com/ad-belikov/aurespo-beta-releases/latest](https://github.com/ad-belikov/aurespo-beta-releases/releases/tag/v1.0.0-beta))
-[![Privacy](https://shields.io)](#privacy--data-export)
-
 ---
 
 ## Screenshots
@@ -125,5 +122,5 @@ In the standard Free tier, you can connect machines and 1 favorite HR sensor, tr
 
 ## Feedback & Device Profile Requests
 
-* **Bug Reports & Feature Requests:** Open an issue in the [Issues](https://github.com<YOUR_GITHUB_USERNAME>/aurespo/issues) tab.
+* **Bug Reports & Feature Requests:** Open an issue in the [Issues](https://github.com.фв-иудшлщм/aurespo/issues) tab.
 * **Submit a Machine HEX Dump:** Go to **Settings → Diagnostics** (or the parser menu during a session) and email your report to `incoming.aurespo@gmail.com`.
