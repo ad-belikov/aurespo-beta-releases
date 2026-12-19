@@ -2,8 +2,8 @@
 
 **Turn your rowing machine, indoor bike, treadmill, or stepper into a smart training station via Bluetooth Low Energy (BLE) — 100% offline, no accounts, no cloud tracking.**
 
-[![Download APK](https://shields.io)](https://github.com<YOUR_GITHUB_USERNAME>/aurespo/releases/latest)
-[![Platform](https://shields.io)](https://github.com<YOUR_GITHUB_USERNAME>/aurespo/releases)
+[![Download APK](https://shields.io)](https://github.com/ad-belikov/aurespo-beta-releases/latest)
+[![Platform](https://shields.io)](https://github.com/ad-belikov/aurespo-beta-releases/releases)
 [![Privacy](https://shields.io)](#privacy--data-export)
 
 ---
@@ -53,7 +53,7 @@ Aurespo connects directly to cardio machines and heart rate monitors over **Blue
 
 ## Installation (Open Beta)
 
-1. Open the **[Latest Release](https://github.com<YOUR_GITHUB_USERNAME>/aurespo/releases/latest)** page.
+1. Open the **[Latest Release](https://github.com/ad-belikov/aurespo-beta-releases/aurespo/releases/latest)** page.
 2. Under **Assets**, download the **`.apk`** file (e.g., `aurespo-v1.0.0-beta.1.apk`).
 3. Open the downloaded file on your Android device (Android 7.0+) and allow installation from unknown sources if prompted.
 4. Grant **Bluetooth** and **Location** permissions on first launch *(required by Android OS to scan for nearby BLE devices)*.
