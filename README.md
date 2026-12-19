@@ -51,7 +51,7 @@ Aurespo connects directly to cardio machines and heart rate monitors over **Blue
 
 ## Installation (Open Beta)
 
-1. Open the **[Latest Release](https://github.com/ad-belikov/aurespo-beta-releases/releases/tag/v1.0.0-beta))** page.
+1. Open the **[Latest Release](https://github.com/ad-belikov/aurespo-beta-releases/releases/tag/v1.0.0-beta)** page.
 2. Under **Assets**, download the **`.apk`** file (e.g., `aurespo-v1.0.0-beta.1.apk`).
 3. Open the downloaded file on your Android device (Android 7.0+) and allow installation from unknown sources if prompted.
 4. Grant **Bluetooth** and **Location** permissions on first launch *(required by Android OS to scan for nearby BLE devices)*.
